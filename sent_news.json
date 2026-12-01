@@ -1074,5 +1074,13 @@
   "2026-11-25T08:30:00-05:00_Prelim GDP Price Index q/q_preview": {
     "sent_at": "2026-11-25T11:42:32.901985+07:00",
     "actual": "N/A"
+  },
+  "2026-12-01T10:00:00-05:00_ISM Manufacturing PMI_preview": {
+    "sent_at": "2026-12-01T15:11:46.298030+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-01T10:00:00-05:00_JOLTS Job Openings_preview": {
+    "sent_at": "2026-12-01T15:11:46.298030+07:00",
+    "actual": "N/A"
   }
 }
