@@ -1110,5 +1110,21 @@
   "2026-12-08T09:30:00-05:00_Treasury Sec Bessent Speaks_preview": {
     "sent_at": "2026-12-09T05:50:54.169691+07:00",
     "actual": "N/A"
+  },
+  "2026-12-09T14:00:00-05:00_Federal Funds Rate_preview": {
+    "sent_at": "2026-12-10T05:57:20.521194+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-09T14:00:00-05:00_FOMC Economic Projections_preview": {
+    "sent_at": "2026-12-10T05:57:20.521194+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-09T14:00:00-05:00_FOMC Statement_preview": {
+    "sent_at": "2026-12-10T05:57:20.521194+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-09T14:30:00-05:00_FOMC Press Conference_preview": {
+    "sent_at": "2026-12-10T05:57:20.521194+07:00",
+    "actual": "N/A"
   }
 }
