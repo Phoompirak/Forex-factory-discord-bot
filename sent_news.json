@@ -1166,5 +1166,13 @@
   "2026-12-17T08:30:00-05:00_Philly Fed Manufacturing Index_preview": {
     "sent_at": "2026-12-17T15:10:22.255051+07:00",
     "actual": "N/A"
+  },
+  "2026-12-18T10:00:00-05:00_Revised UoM Consumer Sentiment_preview": {
+    "sent_at": "2026-12-18T13:03:03.316271+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-18T10:00:00-05:00_Revised UoM Inflation Expectations_preview": {
+    "sent_at": "2026-12-18T13:03:03.316271+07:00",
+    "actual": "N/A"
   }
 }
