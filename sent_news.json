@@ -1178,5 +1178,17 @@
   "2026-12-22T10:00:00-05:00_CB Consumer Confidence_preview": {
     "sent_at": "2026-12-22T15:14:20.027829+07:00",
     "actual": "N/A"
+  },
+  "2026-12-23T08:30:00-05:00_Core PCE Price Index m/m_preview": {
+    "sent_at": "2026-12-23T15:04:17.147955+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-23T08:30:00-05:00_Final GDP q/q_preview": {
+    "sent_at": "2026-12-23T15:04:17.147955+07:00",
+    "actual": "N/A"
+  },
+  "2026-12-23T08:30:00-05:00_Final GDP Price Index q/q_preview": {
+    "sent_at": "2026-12-23T15:04:17.147955+07:00",
+    "actual": "N/A"
   }
 }
