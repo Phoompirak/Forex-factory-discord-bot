@@ -1190,5 +1190,9 @@
   "2026-12-23T08:30:00-05:00_Final GDP Price Index q/q_preview": {
     "sent_at": "2026-12-23T15:04:17.147955+07:00",
     "actual": "N/A"
+  },
+  "2026-12-28T09:30:00-05:00_President Trump Speaks_preview": {
+    "sent_at": "2026-12-29T03:29:13.618335+07:00",
+    "actual": "N/A"
   }
 }
