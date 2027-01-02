@@ -1198,5 +1198,9 @@
   "2026-12-30T14:00:00-05:00_FOMC Meeting Minutes_preview": {
     "sent_at": "2026-12-30T23:42:26.002103+07:00",
     "actual": "N/A"
+  },
+  "2027-01-02T09:00:00-05:00_President Trump Speaks_preview": {
+    "sent_at": "2027-01-02T11:11:14.181360+07:00",
+    "actual": "N/A"
   }
 }
